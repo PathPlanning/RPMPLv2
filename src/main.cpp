@@ -7,6 +7,7 @@
 #include "RealVectorSpaceState.h"
 #include "config_read_writer/config_read.hpp"
 #include "config_read_writer/ResultsWriter.hpp"
+#include "config_read_writer/RobotObstacleJsonInfo.hpp"
 #include "xArm6.h"
 #include <chrono>
 #include <cmath>
@@ -190,7 +191,7 @@ int main(int argc, char **argv) {
 
     rapidjson::Value path_array(rapidjson::kArrayType);
     
-    std::vector<MDP::ResultsWriter::PathState> result_path_pathstate;
+    std::vector<MDP::RobotObstacleJsonInfo::PathState> result_path_pathstate;
     for (const std::shared_ptr<base::State> &state : result_path)
     {
         double point_time = state->getTime();

@@ -66,7 +66,7 @@ add_subdirectory("../STRRT_Planner/src/config_read_writer" ./config_read_writer)
 add_subdirectory("../STRRT_Planner/src/CollisionManager" ./CollisionManager)
 
 
-set(PROJECT_LIBRARIES gtest glog gflags nanoflann::nanoflann kdl_parser orocos-kdl fcl hpp-fcl config_read_writer CollisionManager ccd yaml-cpp)
+set(PROJECT_LIBRARIES gtest glog gflags nanoflann::nanoflann kdl_parser orocos-kdl fcl coal config_read_writer CollisionManager ccd yaml-cpp)
 
 set(MAIN_PROJECT_BUILD_DIR ${CMAKE_CURRENT_SOURCE_DIR}/build)
 
